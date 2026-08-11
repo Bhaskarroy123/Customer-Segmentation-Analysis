@@ -1,0 +1,17 @@
+# Dataset
+dataset/online_retail_II.xlsx
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI temporary files
+*.pbi/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
