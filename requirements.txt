@@ -1,7 +1,5 @@
+streamlit
 pandas
 numpy
-matplotlib
-seaborn
-scikit-learn
+plotly
 openpyxl
-jupyter
